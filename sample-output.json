@@ -1,0 +1,18 @@
+{
+  "name": "Austin Urban Veterinary Center",
+  "category": "Animal hospital",
+  "address": "710 W 5th St, Austin, TX 78701",
+  "rating": 4.9,
+  "reviewsCount": 531,
+  "contactFound": true,
+  "_contact": {
+    "emails": [],
+    "phones": [
+      "+15124762882",
+      "+17377038424",
+      "5124762882",
+      "7377038424",
+      "787015124762882"
+    ]
+  }
+}
