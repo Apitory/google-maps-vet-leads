@@ -164,7 +164,7 @@ Veterinary clinics open, merge and move constantly. Run this Actor on a monthly 
 
 ## Support
 
-Questions, vet-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, vet-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
